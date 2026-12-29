@@ -1,0 +1,11 @@
+# Compiled binaries & object files
+*.exe
+*.out
+*.o
+*.obj
+_test_bins/
+
+# Editor / OS metadata
+.vscode/
+.DS_Store
+Thumbs.db
